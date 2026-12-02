@@ -1,0 +1,39 @@
+PASS: DFS directed cycle
+PASS: DFS acyclic graph
+PASS: DFS self loop
+PASS: DFS relabeling preserves cycle
+PASS: DFS invalid dimension rejected
+PASS: DFS invalid matrix value rejected
+PASS: PID two tolerance groups
+PASS: PID grid size 0.05
+PASS: PID top ten 0.05
+PASS: PID score consistency 0.05
+PASS: PID reference top-ten scores 0.05
+PASS: PID grid size 0.02
+PASS: PID top ten 0.02
+PASS: PID score consistency 0.02
+PASS: PID reference top-ten scores 0.02
+PASS: Stack priority and stable tie
+PASS: Stack single process
+PASS: Stack invalid target rejected
+PASS: Stack 100 seeded reference cases
+PASS: Heap Low collision policy
+PASS: Heap High collision policy
+PASS: Heap empty
+PASS: Heap ascending extraction
+PASS: Heap duplicate event rejected
+PASS: Heap 200 seeded policy cases
+PASS: Dijkstra original network 0->4
+PASS: Dijkstra original network 1->3
+PASS: Dijkstra original network 2->0
+PASS: Dijkstra unreachable target
+PASS: Dijkstra source equals target
+PASS: Dijkstra negative weight rejected
+PASS: Floyd-Warshall indirect shorter path
+PASS: Floyd-Warshall negative edge
+PASS: Floyd-Warshall negative cycle
+PASS: Floyd-Warshall isolated vertex
+PASS: 20 seeded graph cross-checks
+
+TEST GROUPS PASSED: 36
+ALL SOFTWARE TESTS PASSED
